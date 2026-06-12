@@ -1,0 +1,116 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+/* HEADER */
+header {
+    background: #111;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+header h1 {
+    color: white;
+}
+
+.nav-link {
+    color: white;
+    margin-right: 15px;
+    text-decoration: none;
+}
+
+.nav-link:hover {
+    color: #ffcc00;
+}
+
+/* CAROUSEL */
+.carousel-img {
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* MOVIE CARD */
+.movie-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.movie-card:hover {
+    transform: scale(1.05);
+}
+
+.movie-img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* SEATS */
+.seat-container {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 400px;
+    margin-top: 20px;
+}
+
+.seat {
+    width: 40px;
+    height: 40px;
+    margin: 5px;
+    background: #ddd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.seat.selected {
+    background: green;
+    color: white;
+}
+
+.seat.occupied {
+    background: red;
+    color: white;
+    cursor: not-allowed;
+}
+
+/* BOOKING SUMMARY */
+.booking-summary {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+/* LEGEND */
+.seat-legend {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    margin-right: 5px;
+    border-radius: 3px;
+}
+
+.seat-legend.available {
+    background: #ddd;
+}
+
+.seat-legend.selected {
+    background: green;
+}
+
+.seat-legend.occupied {
+    background: red;
+}
+
+/* STAR RATING */
+.filled {
+    color: gold;
+}
